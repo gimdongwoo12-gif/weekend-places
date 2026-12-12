@@ -402,6 +402,134 @@
         "license": "CC0",
         "page": "https://commons.wikimedia.org/wiki/File:Yangdong_Village_02.jpg"
       }
+    },
+    {
+      "region": "제주도",
+      "name": "한라산",
+      "desc": "남한에서 가장 높은 화산, 제주의 상징",
+      "kind": "산",
+      "source": "https://en.wikipedia.org/wiki/Hallasan",
+      "lat": 33.36167,
+      "lng": 126.52917,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Hallasan_Above.jpg/500px-Hallasan_Above.jpg",
+        "author": "LG전자",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Hallasan_Above.jpg"
+      }
+    },
+    {
+      "region": "제주도",
+      "name": "성산일출봉",
+      "desc": "바다에서 솟은 화산 분화구, 일출 명소",
+      "kind": "화산",
+      "source": "https://en.wikipedia.org/wiki/Seongsan_Ilchulbong",
+      "lat": 33.4585,
+      "lng": 126.942,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Seongsan_Ilchulbong_from_the_air.jpg/500px-Seongsan_Ilchulbong_from_the_air.jpg",
+        "author": "Korea.net / Korean Culture and Information Service",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Seongsan_Ilchulbong_from_the_air.jpg"
+      }
+    },
+    {
+      "region": "제주도",
+      "name": "만장굴",
+      "desc": "용암이 흘러 만든 긴 동굴",
+      "kind": "동굴",
+      "source": "https://en.wikipedia.org/wiki/Manjanggul",
+      "lat": 33.5282,
+      "lng": 126.7701,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Manjanggul_lava_column%2C_largest_in_the_world.jpg/500px-Manjanggul_lava_column%2C_largest_in_the_world.jpg",
+        "author": "AhmadElq",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Manjanggul_lava_column,_largest_in_the_world.jpg"
+      }
+    },
+    {
+      "region": "제주도",
+      "name": "협재해수욕장",
+      "desc": "맑고 얕은 바다가 펼쳐진 서쪽 해변",
+      "kind": "바다",
+      "source": "https://en.wikipedia.org/wiki/Hyeopjae_Beach",
+      "lat": 33.3943,
+      "lng": 126.2399,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hyeopjae.jpg/500px-Hyeopjae.jpg",
+        "author": "Lcarrion88",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Hyeopjae.jpg"
+      }
+    },
+    {
+      "region": "제주도",
+      "name": "천지연폭포",
+      "desc": "서귀포 시내 가까이 있는 폭포",
+      "kind": "폭포",
+      "source": "https://en.wikipedia.org/wiki/Cheonjeyeon_Waterfalls",
+      "lat": 33.2528,
+      "lng": 126.4173,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Cheonjeyeon_Waterfall%2C_Jeju_-_Cheonjeyeon2548.jpg/500px-Cheonjeyeon_Waterfall%2C_Jeju_-_Cheonjeyeon2548.jpg",
+        "author": "lumoplank",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Cheonjeyeon_Waterfall,_Jeju_-_Cheonjeyeon2548.jpg"
+      }
+    },
+    {
+      "region": "제주도",
+      "name": "정방폭포",
+      "desc": "바다로 곧장 떨어지는 폭포",
+      "kind": "폭포",
+      "source": "https://en.wikipedia.org/wiki/Jeongbang_Waterfall",
+      "lat": 33.24465,
+      "lng": 126.57166,
+      "indoor": false,
+      "photo": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Jeongbang_Waterfall.jpg",
+        "author": "Shane Porter EssPea",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jeongbang_Waterfall.jpg"
+      }
+    },
+    {
+      "region": "제주도",
+      "name": "국립제주박물관",
+      "desc": "제주의 역사와 문화를 전시한 박물관",
+      "kind": "박물관",
+      "source": "https://en.wikipedia.org/wiki/Jeju_National_Museum",
+      "lat": 33.513,
+      "lng": 126.548,
+      "indoor": true,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Jeju_Island_20141129_10_%2815926202611%29.jpg/500px-Jeju_Island_20141129_10_%2815926202611%29.jpg",
+        "author": "Republic of Korea",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jeju_Island_20141129_10_(15926202611).jpg"
+      }
+    },
+    {
+      "region": "제주도",
+      "name": "제주돌문화공원",
+      "desc": "제주의 돌 문화를 보여 주는 공원",
+      "kind": "공원",
+      "source": "https://en.wikipedia.org/wiki/Jeju_Stone_Park",
+      "lat": 33.448,
+      "lng": 126.658,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Jeju_Stone_Museum_01.jpg/500px-Jeju_Stone_Museum_01.jpg",
+        "author": "Bernard Gagnon",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jeju_Stone_Museum_01.jpg"
+      }
     }
   ]
 }
