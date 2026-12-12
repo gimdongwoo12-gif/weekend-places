@@ -176,8 +176,8 @@ function renderResults() {
   if (places.length === 0) {
     const box = el("p", "empty");
     box.append(
-      el("strong", "", region + " 장소는 아직 준비 중이에요."),
-      document.createTextNode("다른 지역을 먼저 골라 보세요.")
+      el("strong", "", region + " 장소는 지금 모으는 중이라 비어 있어요."),
+      document.createTextNode("정리되는 대로 채워질 예정이에요. 그동안 다른 지역을 먼저 둘러보세요.")
     );
     resultsEl.append(box);
     return;
