@@ -8,7 +8,14 @@
       "kind": "궁궐",
       "source": "https://en.wikipedia.org/wiki/Gyeongbokgung",
       "lat": 37.57988,
-      "lng": 126.9768
+      "lng": 126.9768,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/500px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg",
+        "author": "서울관광 아카이브",
+        "license": "KOGL Type 1",
+        "page": "https://commons.wikimedia.org/wiki/File:%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg"
+      }
     },
     {
       "region": "서울",
@@ -17,7 +24,14 @@
       "kind": "궁궐",
       "source": "https://en.wikipedia.org/wiki/Changdeokgung",
       "lat": 37.57944,
-      "lng": 126.99278
+      "lng": 126.99278,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg/500px-%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg",
+        "author": "문화재청",
+        "license": "KOGL Type 1",
+        "page": "https://commons.wikimedia.org/wiki/File:%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_(2012).jpg"
+      }
     },
     {
       "region": "서울",
@@ -26,7 +40,14 @@
       "kind": "마을",
       "source": "https://english.visitseoul.net/attractions/Bukchon-Hanok-Village/ENP000261",
       "lat": 37.58306,
-      "lng": 126.98361
+      "lng": 126.98361,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Bukchon_Hanok_Village_01.jpg/500px-Bukchon_Hanok_Village_01.jpg",
+        "author": "Bgag",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_01.jpg"
+      }
     },
     {
       "region": "서울",
@@ -35,7 +56,8 @@
       "kind": "전망대",
       "source": "https://en.wikipedia.org/wiki/Namsan_Seoul_Tower",
       "lat": 37.55122,
-      "lng": 126.98828
+      "lng": 126.98828,
+      "indoor": false
     },
     {
       "region": "서울",
@@ -44,7 +66,14 @@
       "kind": "산",
       "source": "https://en.wikipedia.org/wiki/Bukhansan_National_Park",
       "lat": 37.675,
-      "lng": 126.982
+      "lng": 126.982,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Bukhansan_National_Park_2006-03-28.JPG/500px-Bukhansan_National_Park_2006-03-28.JPG",
+        "author": "Geomr",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Bukhansan_National_Park_2006-03-28.JPG"
+      }
     },
     {
       "region": "서울",
@@ -53,7 +82,30 @@
       "kind": "박물관",
       "source": "https://en.wikipedia.org/wiki/National_Museum_of_Korea",
       "lat": 37.5239,
-      "lng": 126.9803
+      "lng": 126.9803,
+      "indoor": true,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg/500px-National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg",
+        "author": "Richard Mortel",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Korea,_Seoul_(2)_(40236586235).jpg"
+      }
+    },
+    {
+      "region": "서울",
+      "name": "전쟁기념관",
+      "desc": "한국 전쟁사를 전시한 대형 기념관",
+      "kind": "박물관",
+      "source": "https://en.wikipedia.org/wiki/War_Memorial_of_Korea",
+      "lat": 37.5365,
+      "lng": 126.9771,
+      "indoor": true,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/The_War_Memorial_Of_Korea_240615_02.jpg/500px-The_War_Memorial_Of_Korea_240615_02.jpg",
+        "author": "Youngjin",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:The_War_Memorial_Of_Korea_240615_02.jpg"
+      }
     },
     {
       "region": "부산",
@@ -62,7 +114,14 @@
       "kind": "바다",
       "source": "https://en.wikipedia.org/wiki/Haeundae_Beach",
       "lat": 35.15855,
-      "lng": 129.16053
+      "lng": 129.16053,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Haeundae_Beach_May_2024.jpg/500px-Haeundae_Beach_May_2024.jpg",
+        "author": "Brit in Seoul",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Haeundae_Beach_May_2024.jpg"
+      }
     },
     {
       "region": "부산",
@@ -71,7 +130,14 @@
       "kind": "바다",
       "source": "https://en.wikipedia.org/wiki/Gwangalli_Beach",
       "lat": 35.15417,
-      "lng": 129.12056
+      "lng": 129.12056,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Gwangalli_Beach.jpg/500px-Gwangalli_Beach.jpg",
+        "author": "Chelsea Hicks",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gwangalli_Beach.jpg"
+      }
     },
     {
       "region": "부산",
@@ -80,7 +146,14 @@
       "kind": "마을",
       "source": "https://en.wikipedia.org/wiki/Gamcheon_Culture_Village",
       "lat": 35.097,
-      "lng": 129.009
+      "lng": 129.009,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Gamcheon_Houses%2C_2024.jpg/500px-Gamcheon_Houses%2C_2024.jpg",
+        "author": "Bl00dnFl4mes",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gamcheon_Houses,_2024.jpg"
+      }
     },
     {
       "region": "부산",
@@ -89,7 +162,14 @@
       "kind": "사찰",
       "source": "https://en.wikipedia.org/wiki/Haedong_Yonggungsa",
       "lat": 35.18833,
-      "lng": 129.22333
+      "lng": 129.22333,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/%ED%95%B4%EB%8F%99%EC%9A%A9%EA%B6%81%EC%82%AC_%EC%82%AC%EC%B0%B0_%EC%A0%84%EA%B2%BD.jpg/500px-%ED%95%B4%EB%8F%99%EC%9A%A9%EA%B6%81%EC%82%AC_%EC%82%AC%EC%B0%B0_%EC%A0%84%EA%B2%BD.jpg",
+        "author": "박혜민",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:%ED%95%B4%EB%8F%99%EC%9A%A9%EA%B6%81%EC%82%AC_%EC%82%AC%EC%B0%B0_%EC%A0%84%EA%B2%BD.jpg"
+      }
     },
     {
       "region": "부산",
@@ -98,7 +178,14 @@
       "kind": "공원",
       "source": "https://en.wikipedia.org/wiki/Taejongdae",
       "lat": 35.05,
-      "lng": 129.08306
+      "lng": 129.08306,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Korea-Busan-Taejongdae-03.jpg/500px-Korea-Busan-Taejongdae-03.jpg",
+        "author": "intacto",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Korea-Busan-Taejongdae-03.jpg"
+      }
     },
     {
       "region": "부산",
@@ -107,7 +194,46 @@
       "kind": "시장",
       "source": "https://www.visitbusan.net/en/index.do?menuCd=DOM_000000302002001000&uc_seq=1409&lang_cd=en",
       "lat": 35.09667,
-      "lng": 129.03
+      "lng": 129.03,
+      "indoor": true,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Jagalchi_Market_20200523_019.jpg/500px-Jagalchi_Market_20200523_019.jpg",
+        "author": "Mobius6",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jagalchi_Market_20200523_019.jpg"
+      }
+    },
+    {
+      "region": "부산",
+      "name": "부산박물관",
+      "desc": "부산의 역사와 문화를 전시한 박물관",
+      "kind": "박물관",
+      "source": "https://en.wikipedia.org/wiki/Busan_Museum",
+      "lat": 35.12936,
+      "lng": 129.0942,
+      "indoor": true,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Busan_museum.JPG/500px-Busan_museum.JPG",
+        "author": "hyolee2",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Busan_museum.JPG"
+      }
+    },
+    {
+      "region": "부산",
+      "name": "영화의전당",
+      "desc": "부산국제영화제가 열리는 영화·문화 공간",
+      "kind": "문화시설",
+      "source": "https://en.wikipedia.org/wiki/Busan_Cinema_Center",
+      "lat": 35.1712,
+      "lng": 129.1272,
+      "indoor": true,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Busan_Cinema_Center_BIFF_2023.jpg/500px-Busan_Cinema_Center_BIFF_2023.jpg",
+        "author": "399scout",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Busan_Cinema_Center_BIFF_2023.jpg"
+      }
     },
     {
       "region": "강릉",
@@ -116,7 +242,8 @@
       "kind": "바다",
       "source": "https://ko.wikipedia.org/wiki/%EA%B2%BD%ED%8F%AC%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5",
       "lat": 37.80567,
-      "lng": 128.91076
+      "lng": 128.91076,
+      "indoor": false
     },
     {
       "region": "강릉",
@@ -125,7 +252,8 @@
       "kind": "바다",
       "source": "https://en.wikipedia.org/wiki/Jeongdongjin",
       "lat": 37.69191,
-      "lng": 129.03269
+      "lng": 129.03269,
+      "indoor": false
     },
     {
       "region": "강릉",
@@ -134,7 +262,14 @@
       "kind": "고택",
       "source": "https://en.wikipedia.org/wiki/Ojukheon",
       "lat": 37.77856,
-      "lng": 128.87778
+      "lng": 128.87778,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/20151003OjukheonDSC03018.jpg/500px-20151003OjukheonDSC03018.jpg",
+        "author": "최광모",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:20151003OjukheonDSC03018.jpg"
+      }
     },
     {
       "region": "강릉",
@@ -143,7 +278,8 @@
       "kind": "바다",
       "source": "https://ko.wikipedia.org/wiki/%EC%95%88%EB%AA%A9%ED%95%B4%EB%B3%80",
       "lat": 37.77276,
-      "lng": 128.94758
+      "lng": 128.94758,
+      "indoor": false
     },
     {
       "region": "강릉",
@@ -152,7 +288,8 @@
       "kind": "고택",
       "source": "https://ko.wikipedia.org/wiki/%EC%84%A0%EA%B5%90%EC%9E%A5",
       "lat": 37.78667,
-      "lng": 128.88511
+      "lng": 128.88511,
+      "indoor": false
     },
     {
       "region": "경주",
@@ -161,7 +298,14 @@
       "kind": "사찰",
       "source": "https://en.wikipedia.org/wiki/Bulguksa",
       "lat": 35.79,
-      "lng": 129.33222
+      "lng": 129.33222,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg/500px-Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg",
+        "author": "작성자 미상",
+        "license": "퍼블릭 도메인",
+        "page": "https://commons.wikimedia.org/wiki/File:Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju,_Korea.jpg"
+      }
     },
     {
       "region": "경주",
@@ -170,7 +314,14 @@
       "kind": "석굴",
       "source": "https://en.wikipedia.org/wiki/Seokguram",
       "lat": 35.795,
-      "lng": 129.34917
+      "lng": 129.34917,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Front_view_of_Seokguram_from_front_chamber.jpg/500px-Front_view_of_Seokguram_from_front_chamber.jpg",
+        "author": "Seok-Hong, Han",
+        "license": "KOGL Type 1",
+        "page": "https://commons.wikimedia.org/wiki/File:Front_view_of_Seokguram_from_front_chamber.jpg"
+      }
     },
     {
       "region": "경주",
@@ -179,7 +330,14 @@
       "kind": "유적",
       "source": "https://en.wikipedia.org/wiki/Cheomseongdae",
       "lat": 35.83472,
-      "lng": 129.219
+      "lng": 129.219,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Cheomseongdae_Observatory_under_blue_sky_in_Gyeongju_South_Korea.jpg/500px-Cheomseongdae_Observatory_under_blue_sky_in_Gyeongju_South_Korea.jpg",
+        "author": "Basile Morin",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Cheomseongdae_Observatory_under_blue_sky_in_Gyeongju_South_Korea.jpg"
+      }
     },
     {
       "region": "경주",
@@ -188,7 +346,14 @@
       "kind": "고분",
       "source": "https://en.wikipedia.org/wiki/Daereungwon",
       "lat": 35.838,
-      "lng": 129.212
+      "lng": 129.212,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Gyeongju_-_King_Tomb_Park_-_panoramio.jpg/500px-Gyeongju_-_King_Tomb_Park_-_panoramio.jpg",
+        "author": "dokaspar",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gyeongju_-_King_Tomb_Park_-_panoramio.jpg"
+      }
     },
     {
       "region": "경주",
@@ -197,7 +362,14 @@
       "kind": "유적",
       "source": "https://en.wikipedia.org/wiki/Donggung_Palace_and_Wolji_Pond",
       "lat": 35.83462,
-      "lng": 129.22711
+      "lng": 129.22711,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Water_reflection_of_Donggung_Palace_in_Wolji_Pond_at_blue_hour_in_Gyeongju_South_Korea.jpg/500px-Water_reflection_of_Donggung_Palace_in_Wolji_Pond_at_blue_hour_in_Gyeongju_South_Korea.jpg",
+        "author": "Basile Morin",
+        "license": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Water_reflection_of_Donggung_Palace_in_Wolji_Pond_at_blue_hour_in_Gyeongju_South_Korea.jpg"
+      }
     },
     {
       "region": "경주",
@@ -206,7 +378,14 @@
       "kind": "박물관",
       "source": "https://en.wikipedia.org/wiki/Gyeongju_National_Museum",
       "lat": 35.82898,
-      "lng": 129.22836
+      "lng": 129.22836,
+      "indoor": true,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Korea-Gyeongju.National.Museum-02.jpg/500px-Korea-Gyeongju.National.Museum-02.jpg",
+        "author": "martinroell",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Korea-Gyeongju.National.Museum-02.jpg"
+      }
     },
     {
       "region": "경주",
@@ -215,7 +394,14 @@
       "kind": "마을",
       "source": "https://en.wikipedia.org/wiki/Yangdong_Folk_Village",
       "lat": 36.00194,
-      "lng": 129.25333
+      "lng": 129.25333,
+      "indoor": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Yangdong_Village_02.jpg/500px-Yangdong_Village_02.jpg",
+        "author": "Bernard Gagnon",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Yangdong_Village_02.jpg"
+      }
     }
   ]
 }

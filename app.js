@@ -14,6 +14,7 @@ let data = null;
 let map = null;
 let pins = [];   // 장소 번호(0부터)별 지도 핀. 좌표가 없으면 비어 있다.
 let cards = [];  // 장소 번호별 카드
+let indoorOnly = false; // 비 오는 날을 위해 실내 장소만 보기
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
@@ -85,8 +86,42 @@ function setActive(index, { pan = false, scroll = false } = {}) {
   }
 }
 
+/* 장소 사진. 주소가 없거나 불러오지 못하면 사진 칸을 없애서 카드는 그대로 보인다 */
+function renderPhoto(place) {
+  const photo = place.photo;
+  const src = photo && safeUrl(photo.src);
+  if (!src) return null;
+  const frame = el("div", "card-photo");
+  const img = document.createElement("img");
+  img.src = src.href;
+  img.alt = place.name + " 사진";
+  img.loading = "lazy";
+  img.decoding = "async";
+  img.addEventListener("error", () => frame.remove());
+  frame.append(img);
+  return frame;
+}
+
+/* 사진 작성자와 이용 조건. 원본 페이지로 연결한다 */
+function renderCredit(place) {
+  const photo = place.photo;
+  if (!photo || !safeUrl(photo.src) || !photo.author || !photo.license) return null;
+  const text = "사진: " + photo.author + " · " + photo.license;
+  const page = safeUrl(photo.page);
+  if (!page) return el("p", "photo-credit", text);
+  const wrap = el("p", "photo-credit");
+  const link = el("a", "", text);
+  link.href = page.href;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  wrap.append(link);
+  return wrap;
+}
+
 function renderCard(place, index, mapReady) {
   const card = el("li", "card");
+  const photo = renderPhoto(place);
+  if (photo) card.append(photo);
   const top = el("div", "card-top");
   if (mapReady && hasCoords(place)) top.append(el("span", "num", String(index + 1)));
   top.append(el("span", "kind", place.kind));
@@ -110,6 +145,9 @@ function renderCard(place, index, mapReady) {
     actions.append(link);
   }
   if (actions.childElementCount > 0) card.append(actions);
+
+  const credit = renderCredit(place);
+  if (credit) card.append(credit);
 
   card.addEventListener("click", (event) => {
     if (event.target.closest("a, button")) return;
@@ -171,15 +209,40 @@ function renderResults() {
     return;
   }
 
-  const places = placesOf(region);
+  const all = placesOf(region);
+  const places = indoorOnly ? all.filter((p) => p.indoor === true) : all;
 
-  if (places.length === 0) {
+  if (all.length === 0) {
     const box = el("p", "empty");
     box.append(
       el("strong", "", region + " 장소는 지금 모으는 중이라 비어 있어요."),
       document.createTextNode("정리되는 대로 채워질 예정이에요. 그동안 다른 지역을 먼저 둘러보세요.")
     );
     resultsEl.append(box);
+    return;
+  }
+
+  const head = el("div", "results-head");
+  const title = indoorOnly
+    ? region + "에서 실내로 갈 만한 곳" + (places.length > 0 ? " " + places.length + "곳" : "")
+    : region + "에서 갈 만한 곳 " + places.length + "곳";
+  const toggle = el("button", "filter", "비 오는 날, 실내만 보기");
+  toggle.type = "button";
+  toggle.setAttribute("aria-pressed", String(indoorOnly));
+  toggle.addEventListener("click", () => {
+    indoorOnly = !indoorOnly;
+    renderResults();
+    resultsEl.querySelector(".filter")?.focus();
+  });
+  head.append(el("h2", "results-title", title), toggle);
+
+  if (places.length === 0) {
+    const box = el("p", "empty");
+    box.append(
+      el("strong", "", region + "에는 아직 실내 장소가 없어요."),
+      document.createTextNode("버튼을 다시 누르면 " + region + "의 " + all.length + "곳이 모두 보여요.")
+    );
+    resultsEl.append(head, box);
     return;
   }
 
@@ -192,7 +255,7 @@ function renderResults() {
   mapWrap.append(mapBox);
 
   layout.append(list, mapWrap);
-  resultsEl.append(el("h2", "results-title", region + "에서 갈 만한 곳 " + places.length + "곳"), layout);
+  resultsEl.append(head, layout);
 
   // 지도는 화면에 붙은 뒤에 만들어야 크기를 정확히 잡는다
   const mapReady = buildMap(mapBox, places);
