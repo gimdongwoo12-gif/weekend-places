@@ -1,11 +1,19 @@
 "use strict";
 
 const DATA_URL = "data/places.json";
+const TILE_URL = "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
+const TILE_CREDIT = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors';
+const KOREA_CENTER = [36.5, 127.8];
+
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const regionsEl = document.getElementById("regions");
 const resultsEl = document.getElementById("results");
 
 let data = null;
+let map = null;
+let pins = [];   // 장소 번호(0부터)별 지도 핀. 좌표가 없으면 비어 있다.
+let cards = [];  // 장소 번호별 카드
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
@@ -23,6 +31,13 @@ function placesOf(region) {
   return data.places.filter((p) => p.region === region);
 }
 
+function hasCoords(place) {
+  return (
+    Number.isFinite(place.lat) && Number.isFinite(place.lng) &&
+    Math.abs(place.lat) <= 90 && Math.abs(place.lng) <= 180
+  );
+}
+
 function safeUrl(value) {
   try {
     const url = new URL(value);
@@ -32,6 +47,7 @@ function safeUrl(value) {
   }
 }
 
+/* 지역 타일 */
 function renderRegions() {
   const current = selectedRegion();
   regionsEl.replaceChildren();
@@ -52,13 +68,38 @@ function renderRegions() {
   }
 }
 
-function renderCard(place) {
+/* 카드와 핀 중 하나를 고르면 둘이 같이 강조된다 */
+function setActive(index, { pan = false, scroll = false } = {}) {
+  cards.forEach((card, i) => card.classList.toggle("is-active", i === index));
+  pins.forEach((pin, i) => {
+    if (!pin) return;
+    const node = pin.getElement();
+    if (node) node.classList.toggle("is-active", i === index);
+    pin.setZIndexOffset(i === index ? 1000 : 0);
+  });
+  if (pan && map && pins[index]) {
+    map.panTo(pins[index].getLatLng(), { animate: !reduceMotion });
+  }
+  if (scroll && cards[index]) {
+    cards[index].scrollIntoView({ block: "nearest", behavior: reduceMotion ? "auto" : "smooth" });
+  }
+}
+
+function renderCard(place, index, mapReady) {
   const card = el("li", "card");
-  card.append(
-    el("span", "kind", place.kind),
-    el("h3", "card-name", place.name),
-    el("p", "card-desc", place.desc)
-  );
+  const top = el("div", "card-top");
+  if (mapReady && hasCoords(place)) top.append(el("span", "num", String(index + 1)));
+  top.append(el("span", "kind", place.kind));
+
+  card.append(top, el("h3", "card-name", place.name), el("p", "card-desc", place.desc));
+
+  const actions = el("div", "card-actions");
+  if (mapReady && hasCoords(place)) {
+    const locate = el("button", "locate", "지도에서 보기");
+    locate.type = "button";
+    locate.addEventListener("click", () => setActive(index, { pan: true }));
+    actions.append(locate);
+  }
 
   const url = safeUrl(place.source);
   if (url) {
@@ -66,13 +107,62 @@ function renderCard(place) {
     link.href = url.href;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
-    card.append(link);
+    actions.append(link);
   }
+  if (actions.childElementCount > 0) card.append(actions);
+
+  card.addEventListener("click", (event) => {
+    if (event.target.closest("a, button")) return;
+    setActive(index, { pan: true });
+  });
   return card;
+}
+
+/* 지도. Leaflet을 못 불러오면 안내만 보여 주고 카드는 그대로 둔다 */
+function buildMap(container, places) {
+  if (typeof L === "undefined") {
+    container.append(el("p", "map-note", "지도를 불러오지 못했어요. 인터넷에 연결돼 있는지 확인하고 새로고침해 주세요."));
+    return false;
+  }
+
+  map = L.map(container, {
+    scrollWheelZoom: false,
+    zoomAnimation: !reduceMotion,
+    markerZoomAnimation: !reduceMotion,
+    fadeAnimation: !reduceMotion,
+  });
+  L.tileLayer(TILE_URL, { maxZoom: 19, attribution: TILE_CREDIT }).addTo(map);
+
+  const points = [];
+  places.forEach((place, index) => {
+    if (!hasCoords(place)) return;
+    const icon = L.divIcon({
+      className: "pin",
+      html: "<span>" + (index + 1) + "</span>",
+      iconSize: [32, 32],
+      iconAnchor: [16, 16],
+    });
+    const pin = L.marker([place.lat, place.lng], { icon, title: place.name, keyboard: true }).addTo(map);
+    pin.on("click", () => setActive(index, { scroll: true }));
+    pins[index] = pin;
+    points.push([place.lat, place.lng]);
+  });
+
+  if (points.length > 0) map.fitBounds(points, { padding: [40, 40], maxZoom: 15 });
+  else map.setView(KOREA_CENTER, 7);
+  return true;
+}
+
+function clearMap() {
+  if (map) map.remove();
+  map = null;
+  pins = [];
+  cards = [];
 }
 
 function renderResults() {
   const region = selectedRegion();
+  clearMap();
   resultsEl.replaceChildren();
 
   if (!region) {
@@ -92,10 +182,24 @@ function renderResults() {
     return;
   }
 
+  const layout = el("div", "layout");
   const list = el("ul", "cards");
-  for (const place of places) list.append(renderCard(place));
+  const mapWrap = el("div", "map-wrap");
+  const mapBox = el("div", "map");
+  mapBox.setAttribute("role", "region");
+  mapBox.setAttribute("aria-label", region + " 장소 지도");
+  mapWrap.append(mapBox);
 
-  resultsEl.append(el("h2", "results-title", region + "에서 갈 만한 곳 " + places.length + "곳"), list);
+  layout.append(list, mapWrap);
+  resultsEl.append(el("h2", "results-title", region + "에서 갈 만한 곳 " + places.length + "곳"), layout);
+
+  // 지도는 화면에 붙은 뒤에 만들어야 크기를 정확히 잡는다
+  const mapReady = buildMap(mapBox, places);
+  places.forEach((place, index) => {
+    const card = renderCard(place, index, mapReady);
+    cards[index] = card;
+    list.append(card);
+  });
 }
 
 function render() {
