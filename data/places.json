@@ -1,5 +1,5 @@
 {
-  "regions": ["서울", "부산", "강릉", "제주도"],
+  "regions": ["서울", "부산", "강릉", "경주", "제주도"],
   "places": [
     {
       "region": "서울",
@@ -153,6 +153,69 @@
       "source": "https://ko.wikipedia.org/wiki/%EC%84%A0%EA%B5%90%EC%9E%A5",
       "lat": 37.78667,
       "lng": 128.88511
+    },
+    {
+      "region": "경주",
+      "name": "불국사",
+      "desc": "토함산 자락의 신라 대표 불교 사찰",
+      "kind": "사찰",
+      "source": "https://en.wikipedia.org/wiki/Bulguksa",
+      "lat": 35.79,
+      "lng": 129.33222
+    },
+    {
+      "region": "경주",
+      "name": "석굴암",
+      "desc": "토함산에 자리한 석굴 암자",
+      "kind": "석굴",
+      "source": "https://en.wikipedia.org/wiki/Seokguram",
+      "lat": 35.795,
+      "lng": 129.34917
+    },
+    {
+      "region": "경주",
+      "name": "첨성대",
+      "desc": "아시아에서 가장 오래된 천문대로 꼽힘",
+      "kind": "유적",
+      "source": "https://en.wikipedia.org/wiki/Cheomseongdae",
+      "lat": 35.83472,
+      "lng": 129.219
+    },
+    {
+      "region": "경주",
+      "name": "대릉원",
+      "desc": "신라 시대 거대한 고분이 모인 유적",
+      "kind": "고분",
+      "source": "https://en.wikipedia.org/wiki/Daereungwon",
+      "lat": 35.838,
+      "lng": 129.212
+    },
+    {
+      "region": "경주",
+      "name": "동궁과 월지",
+      "desc": "신라가 674년에 만든 별궁과 인공 연못",
+      "kind": "유적",
+      "source": "https://en.wikipedia.org/wiki/Donggung_Palace_and_Wolji_Pond",
+      "lat": 35.83462,
+      "lng": 129.22711
+    },
+    {
+      "region": "경주",
+      "name": "국립경주박물관",
+      "desc": "신라 유물을 중심으로 전시하는 박물관",
+      "kind": "박물관",
+      "source": "https://en.wikipedia.org/wiki/Gyeongju_National_Museum",
+      "lat": 35.82898,
+      "lng": 129.22836
+    },
+    {
+      "region": "경주",
+      "name": "양동마을",
+      "desc": "조선 양반 마을, 2010년 유네스코 세계유산",
+      "kind": "마을",
+      "source": "https://en.wikipedia.org/wiki/Yangdong_Folk_Village",
+      "lat": 36.00194,
+      "lng": 129.25333
     }
   ]
 }
