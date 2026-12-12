@@ -1,0 +1,222 @@
+:root {
+  --blue: #1A56F0;
+  --blue-deep: #1240BD;
+  --ink: #0F1B3D;
+  --muted: #56638A;
+  --sky: #F2F6FF;
+  --tint: #DEE8FF;
+  --line: #CFDAF5;
+  --paper: #FFFFFF;
+  --font: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--sky);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.page {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 3.5rem 1.25rem 4rem;
+}
+
+/* 머리글 */
+.head { margin-bottom: 2.25rem; }
+
+.title {
+  margin: 0;
+  color: var(--blue);
+  font-size: clamp(2.75rem, 9vw, 5rem);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
+.intro {
+  margin: 0.75rem 0 0;
+  font-size: clamp(1.1rem, 2.6vw, 1.4rem);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+/* 지역 선택 */
+.regions {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+}
+
+.region {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 7.5rem;
+  padding: 1rem 1.1rem;
+  border: 2px solid var(--blue);
+  border-radius: 1.25rem;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.region-name {
+  font-size: clamp(1.4rem, 3.6vw, 2.1rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.region-count {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.region:hover { background: var(--tint); }
+
+.region[aria-pressed="true"] {
+  background: var(--blue);
+  color: #fff;
+}
+
+.region[aria-pressed="true"] .region-count { color: #DCE6FF; }
+
+.region:focus-visible,
+.source:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+/* 결과 */
+.results { margin-top: 2.5rem; }
+
+.results-title {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.2rem, 3vw, 1.6rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.hint,
+.empty,
+.notice {
+  max-width: 34rem;
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.empty {
+  padding: 1.25rem 1.4rem;
+  border: 2px dashed var(--line);
+  border-radius: 1rem;
+  background: var(--paper);
+}
+
+.empty strong { display: block; margin-bottom: 0.25rem; color: var(--ink); }
+
+.notice {
+  padding: 1rem 1.25rem;
+  border-left: 4px solid var(--blue);
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.notice code {
+  padding: 0.1rem 0.4rem;
+  border-radius: 0.35rem;
+  background: var(--tint);
+  font-size: 0.95em;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1.25rem 1.3rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.9rem;
+  background: var(--paper);
+}
+
+.kind {
+  align-self: flex-start;
+  padding: 0.15rem 0.7rem;
+  border-radius: 999px;
+  background: var(--tint);
+  color: var(--blue-deep);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.card-name {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.card-desc {
+  margin: 0;
+  flex: 1;
+  color: var(--ink);
+}
+
+.source {
+  align-self: flex-start;
+  margin-top: 0.4rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.source:hover { color: var(--blue); }
+
+/* 지역을 바꿀 때 카드가 나타나는 효과 (이 앱의 유일한 움직임) */
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: none; }
+}
+
+.card { animation: reveal 0.28s ease-out backwards; }
+.card:nth-child(2) { animation-delay: 0.04s; }
+.card:nth-child(3) { animation-delay: 0.08s; }
+.card:nth-child(4) { animation-delay: 0.12s; }
+.card:nth-child(5) { animation-delay: 0.16s; }
+.card:nth-child(n+6) { animation-delay: 0.2s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .card { animation: none; }
+  .region { transition: none; }
+}
+
+@media (max-width: 40rem) {
+  .page { padding-top: 2.25rem; }
+  .regions { grid-template-columns: repeat(2, 1fr); }
+  .region { min-height: 6rem; }
+}

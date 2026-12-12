@@ -1,0 +1,124 @@
+{
+  "regions": ["서울", "부산", "강릉", "제주도"],
+  "places": [
+    {
+      "region": "서울",
+      "name": "경복궁",
+      "desc": "1395년에 지은 조선의 첫 번째 왕궁",
+      "kind": "궁궐",
+      "source": "https://en.wikipedia.org/wiki/Gyeongbokgung"
+    },
+    {
+      "region": "서울",
+      "name": "창덕궁",
+      "desc": "1997년 유네스코 세계유산이 된 궁궐",
+      "kind": "궁궐",
+      "source": "https://en.wikipedia.org/wiki/Changdeokgung"
+    },
+    {
+      "region": "서울",
+      "name": "북촌한옥마을",
+      "desc": "사람이 실제로 살아가는 한옥 동네",
+      "kind": "마을",
+      "source": "https://english.visitseoul.net/attractions/Bukchon-Hanok-Village/ENP000261"
+    },
+    {
+      "region": "서울",
+      "name": "남산서울타워",
+      "desc": "남산 정상에 선 통신·전망 타워",
+      "kind": "전망대",
+      "source": "https://en.wikipedia.org/wiki/Namsan_Seoul_Tower"
+    },
+    {
+      "region": "서울",
+      "name": "북한산",
+      "desc": "서울과 경기도에 걸친 국립공원",
+      "kind": "산",
+      "source": "https://en.wikipedia.org/wiki/Bukhansan_National_Park"
+    },
+    {
+      "region": "서울",
+      "name": "국립중앙박물관",
+      "desc": "한국 역사와 미술을 아우르는 대표 박물관",
+      "kind": "박물관",
+      "source": "https://en.wikipedia.org/wiki/National_Museum_of_Korea"
+    },
+    {
+      "region": "부산",
+      "name": "해운대해수욕장",
+      "desc": "모래사장 약 1.46km, 부산 대표 해변",
+      "kind": "바다",
+      "source": "https://en.wikipedia.org/wiki/Haeundae_Beach"
+    },
+    {
+      "region": "부산",
+      "name": "광안리해수욕장",
+      "desc": "광안대교가 가로지르는 만의 해변",
+      "kind": "바다",
+      "source": "https://en.wikipedia.org/wiki/Gwangalli_Beach"
+    },
+    {
+      "region": "부산",
+      "name": "감천문화마을",
+      "desc": "산비탈에 알록달록한 집이 이어진 마을",
+      "kind": "마을",
+      "source": "https://en.wikipedia.org/wiki/Gamcheon_Culture_Village"
+    },
+    {
+      "region": "부산",
+      "name": "해동용궁사",
+      "desc": "기장 바닷가에 자리한 불교 사찰",
+      "kind": "사찰",
+      "source": "https://en.wikipedia.org/wiki/Haedong_Yonggungsa"
+    },
+    {
+      "region": "부산",
+      "name": "태종대",
+      "desc": "영도 남쪽 끝에 있는 자연공원",
+      "kind": "공원",
+      "source": "https://en.wikipedia.org/wiki/Taejongdae"
+    },
+    {
+      "region": "부산",
+      "name": "자갈치시장",
+      "desc": "싱싱한 수산물을 파는 야외 시장",
+      "kind": "시장",
+      "source": "https://www.visitbusan.net/en/index.do?menuCd=DOM_000000302002001000&uc_seq=1409&lang_cd=en"
+    },
+    {
+      "region": "강릉",
+      "name": "경포해변",
+      "desc": "경포호 바로 옆의 강릉 대표 해변",
+      "kind": "바다",
+      "source": "https://ko.wikipedia.org/wiki/%EA%B2%BD%ED%8F%AC%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5"
+    },
+    {
+      "region": "강릉",
+      "name": "정동진",
+      "desc": "새해 해돋이 명소로 꼽히는 바닷가 마을",
+      "kind": "바다",
+      "source": "https://en.wikipedia.org/wiki/Jeongdongjin"
+    },
+    {
+      "region": "강릉",
+      "name": "오죽헌",
+      "desc": "신사임당과 율곡 이이가 태어난 집",
+      "kind": "고택",
+      "source": "https://en.wikipedia.org/wiki/Ojukheon"
+    },
+    {
+      "region": "강릉",
+      "name": "안목해변",
+      "desc": "커피거리와 이어진 강릉의 해변",
+      "kind": "바다",
+      "source": "https://ko.wikipedia.org/wiki/%EC%95%88%EB%AA%A9%ED%95%B4%EB%B3%80"
+    },
+    {
+      "region": "강릉",
+      "name": "선교장",
+      "desc": "99칸 규모의 강릉 양반 고택",
+      "kind": "고택",
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%A0%EA%B5%90%EC%9E%A5"
+    }
+  ]
+}
