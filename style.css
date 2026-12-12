@@ -315,6 +315,26 @@ body {
   .pin span { transition: none; }
 }
 
+/* 손가락으로 누르기 좋은 크기(44px 안팎). 터치 화면과 좁은 화면에서만 키운다 */
+@media (pointer: coarse), (max-width: 40rem) {
+  .locate {
+    min-height: 2.75rem;
+    padding: 0.4rem 1.1rem;
+  }
+
+  .source {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+  }
+
+  .leaflet-touch .leaflet-bar a {
+    width: 2.75rem;
+    height: 2.75rem;
+    line-height: 2.75rem;
+  }
+}
+
 @media (max-width: 56rem) {
   .layout { grid-template-columns: 1fr; }
   .map-wrap {

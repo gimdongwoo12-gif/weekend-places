@@ -127,6 +127,7 @@ function buildMap(container, places) {
 
   map = L.map(container, {
     scrollWheelZoom: false,
+    dragging: !L.Browser.mobile, // 휴대폰에서는 지도 위에서 손가락으로 화면을 내릴 수 있게 한다
     zoomAnimation: !reduceMotion,
     markerZoomAnimation: !reduceMotion,
     fadeAnimation: !reduceMotion,
